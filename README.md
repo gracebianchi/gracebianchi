@@ -4,12 +4,6 @@ I'm a senior at UC Santa Barbara, double-majoring in Statistics & Data Science (
 
 [Resume](https://github.com/gracebianchi/gracebianchi/blob/main/Grace%20Bianchi%20Resume%202026%20(27).pdf) | [LinkedIn](http://www.linkedin.com/in/gracefbianchi) | gracefbianchi@gmail.com
 
-## Recent Experience
-
-### Data Quality and Solutions Summer Analyst - MUFG - Summer 2026
-
-Interned on the Data Quality and Solutions team at MUFG, one of the world's largest financial groups, where I worked at the intersection of data engineering and risk analytics. I built a Python and PostgreSQL pipeline to extract and structure a decade of loss-run data, then modeled claim frequency and severity distributions with Monte Carlo simulation to quantify exceedance risk, work that directly supported a coverage reduction saving $250K in premiums. I also validated financial-crimes detection logic in SQL during a legacy-to-new platform migration, ensuring rule parity at an institutional scale.
-
 ## Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
