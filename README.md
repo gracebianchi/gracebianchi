@@ -2,7 +2,7 @@
 
 I'm a senior at UC Santa Barbara, double-majoring in Statistics & Data Science (B.S.) and Economics (B.A.), with a quantitative foundation built through coursework in econometrics, machine learning, and stochastic processes. After graduating from UCSB in June 2027, I will join Johns Hopkins Applied Physics Laboratory as a Data Scientist focused on system performance evaluation. 
 
-[Resume](https://github.com/gracebianchi/gracebianchi/blob/main/Resume_Grace_Bianchi.pdf) | [LinkedIn](http://www.linkedin.com/in/gracefbianchi) | gracefbianchi@gmail.com
+[Resume](https://github.com/gracebianchi/gracebianchi/blob/main/resume_grace_bianchi.pdf) | [LinkedIn](http://www.linkedin.com/in/gracefbianchi) | gracefbianchi@gmail.com
 
 ## Languages
 
